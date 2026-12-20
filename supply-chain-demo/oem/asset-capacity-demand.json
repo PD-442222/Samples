@@ -1,0 +1,19 @@
+{
+  "@context": {
+    "@vocab": "https://w3id.org/edc/v0.0.1/ns/"
+  },
+  "@type": "Asset",
+  "@id": "capacity-demand",
+  "properties": {
+    "name": "Capacity demand",
+    "description": "Demand this company places on its direct supplier, per part, site and period",
+    "contenttype": "application/json",
+    "dataModel": "capacity-plan",
+    "useCase": "demand-and-capacity",
+    "fields": "requestId, companyId, supplierId, siteId, partId, period, status, demandQty, confirmedCapacityQty",
+    "updateFrequency": "start of year and quarter"
+  },
+  "dataAddress": {
+    "type": "test"
+  }
+}

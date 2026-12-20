@@ -1,0 +1,28 @@
+{
+  "@context": {
+    "@vocab": "https://w3id.org/edc/v0.0.1/ns/"
+  },
+  "@type": "ContractRequest",
+  "counterPartyId": "tier1",
+  "counterPartyAddress": "http://localhost:29194/protocol/2025-1",
+  "protocol": "dataspace-protocol-http:2025-1",
+  "policy": {
+    "@context": "http://www.w3.org/ns/odrl.jsonld",
+    "@id": "offer-supply-status:supply-status:22222222-2222-2222-2222-222222222222",
+    "@type": "Offer",
+    "permission": [
+      {
+        "action": "use",
+        "target": "supply-status",
+        "constraint": {
+          "@type": "AtomicConstraint",
+          "leftOperand": "location",
+          "operator": "eq",
+          "rightOperand": "oem"
+        }
+      }
+    ],
+    "assigner": "tier1",
+    "target": "supply-status"
+  }
+}

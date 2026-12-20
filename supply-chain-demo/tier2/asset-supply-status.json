@@ -1,0 +1,19 @@
+{
+  "@context": {
+    "@vocab": "https://w3id.org/edc/v0.0.1/ns/"
+  },
+  "@type": "Asset",
+  "@id": "supply-status",
+  "properties": {
+    "name": "Supply status",
+    "description": "Planned and actual production, closing stock and dispatch, per part, site and date",
+    "contenttype": "application/json",
+    "dataModel": "supply-status",
+    "useCase": "control-tower",
+    "fields": "requestId, companyId, supplierId, siteId, date, partId, plannedProductionQty, actualProductionQty, closingStockQty, dispatchedQty",
+    "updateFrequency": "plans at month start; stock and dispatch near real time"
+  },
+  "dataAddress": {
+    "type": "test"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "@context": {
+    "@vocab": "https://w3id.org/edc/v0.0.1/ns/"
+  },
+  "@type": "Asset",
+  "@id": "capacity-confirmation",
+  "properties": {
+    "name": "Capacity confirmation",
+    "description": "Capacity this supplier confirms against its customer's demand, per part, site and period",
+    "contenttype": "application/json",
+    "dataModel": "capacity-plan",
+    "useCase": "demand-and-capacity",
+    "fields": "requestId, companyId, supplierId, siteId, partId, period, status, demandQty, confirmedCapacityQty",
+    "updateFrequency": "start of year and quarter"
+  },
+  "dataAddress": {
+    "type": "test"
+  }
+}

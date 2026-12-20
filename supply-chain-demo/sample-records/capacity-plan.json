@@ -1,0 +1,11 @@
+{
+  "requestId": "REQ-0001",
+  "companyId": "tier1",
+  "supplierId": "tier2",
+  "siteId": "SITE-01",
+  "partId": "PART-1001",
+  "period": "2027-Q1",
+  "status": "confirmed",
+  "demandQty": 12000,
+  "confirmedCapacityQty": 10500
+}

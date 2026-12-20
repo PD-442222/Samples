@@ -1,0 +1,12 @@
+{
+  "requestId": "REQ-0002",
+  "companyId": "tier1",
+  "supplierId": "tier2",
+  "siteId": "SITE-01",
+  "date": "2027-01-11",
+  "partId": "PART-1001",
+  "plannedProductionQty": 900,
+  "actualProductionQty": 840,
+  "closingStockQty": 1300,
+  "dispatchedQty": 800
+}

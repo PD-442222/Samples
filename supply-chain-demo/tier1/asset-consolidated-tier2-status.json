@@ -1,0 +1,20 @@
+{
+  "@context": {
+    "@vocab": "https://w3id.org/edc/v0.0.1/ns/"
+  },
+  "@type": "Asset",
+  "@id": "consolidated-tier2-status",
+  "properties": {
+    "name": "Consolidated tier-2 supply status",
+    "description": "Supply status of this company's own suppliers, consolidated. Put on offer only when the supplier has consented to sharing beyond its direct customer",
+    "contenttype": "application/json",
+    "dataModel": "supply-status",
+    "useCase": "control-tower",
+    "fields": "requestId, companyId, supplierId, siteId, date, partId, plannedProductionQty, actualProductionQty, closingStockQty, dispatchedQty",
+    "updateFrequency": "plans at month start; stock and dispatch near real time",
+    "requiresSupplierConsent": "true"
+  },
+  "dataAddress": {
+    "type": "test"
+  }
+}

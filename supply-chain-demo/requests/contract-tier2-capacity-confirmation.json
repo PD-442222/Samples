@@ -1,0 +1,28 @@
+{
+  "@context": {
+    "@vocab": "https://w3id.org/edc/v0.0.1/ns/"
+  },
+  "@type": "ContractRequest",
+  "counterPartyId": "tier2",
+  "counterPartyAddress": "http://localhost:39194/protocol/2025-1",
+  "protocol": "dataspace-protocol-http:2025-1",
+  "policy": {
+    "@context": "http://www.w3.org/ns/odrl.jsonld",
+    "@id": "offer-capacity-confirmation:capacity-confirmation:11111111-1111-1111-1111-111111111111",
+    "@type": "Offer",
+    "permission": [
+      {
+        "action": "use",
+        "target": "capacity-confirmation",
+        "constraint": {
+          "@type": "AtomicConstraint",
+          "leftOperand": "location",
+          "operator": "eq",
+          "rightOperand": "tier1"
+        }
+      }
+    ],
+    "assigner": "tier2",
+    "target": "capacity-confirmation"
+  }
+}

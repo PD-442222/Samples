@@ -1,0 +1,19 @@
+{
+  "@context": {
+    "@vocab": "https://w3id.org/edc/v0.0.1/ns/"
+  },
+  "@type": "Asset",
+  "@id": "capacity-demand",
+  "properties": {
+    "name": "Capacity demand (passed down)",
+    "description": "Demand this company passes down to its own direct supplier, derived from its customer's demand",
+    "contenttype": "application/json",
+    "dataModel": "capacity-plan",
+    "useCase": "demand-and-capacity",
+    "fields": "requestId, companyId, supplierId, siteId, partId, period, status, demandQty, confirmedCapacityQty",
+    "updateFrequency": "start of year and quarter"
+  },
+  "dataAddress": {
+    "type": "test"
+  }
+}
