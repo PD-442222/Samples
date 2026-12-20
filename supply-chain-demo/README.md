@@ -163,3 +163,16 @@ curl -s -X GET -H "X-Api-Key: password" "http://localhost:19193/management/v4/co
 - Each company's name is self-declared in its settings file. Nothing verifies it.
 - Consent in test 4 is a manual step. Nothing links the supplier's consent to the offer automatically.
 - No record is delivered. The sample records are for reading only.
+
+## Running all four tests in one go
+
+With the three connectors running and section 3 done, this runs tests 1 to 4 and writes the outcome
+to `supply-chain-demo/test-results.md`:
+
+```bash
+bash supply-chain-demo/run-tests.sh
+```
+
+It talks only to the connectors on this machine. Test 4 reads "listed" before consent if the consent
+step has already been done since `tier1` last started; restart `tier1` and repeat its part of
+section 3 to see it fresh.
